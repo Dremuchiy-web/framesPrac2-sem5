@@ -1,0 +1,16 @@
+# Visual Studio / .NET
+bin/
+obj/
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.DotSettings.user
+*.DS_Store
+*.ncb
+*.vcxproj.user
+*.pidb
+*.svclog
+TestResults/
